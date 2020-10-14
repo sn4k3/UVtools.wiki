@@ -1,0 +1,1 @@
+Explain all issues, what they are, what they check, the result on viewer, put some pic examples, etc.
