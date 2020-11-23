@@ -1,11 +1,14 @@
 File conversion allow convert from a format to another format. Think like you have a JPG file but want to convert to PNG.
 
-Most printers only accept a single file format, and if you use the recommended slicer for the printer it will output the right format that you need. Most of the time this is enough for most of the people and they don't need anything else, but the problem is when the compatible slicer is bad or you want to use other anyway. There are "generic" slicers that work with a bunch of formats and the specific slicers that will work only with a brand printer, if you want to use another slicer that don’t cover your printer needs then you just can use it. 
+Most printers only accept a single file format, and if you use the recommended slicer for the printer it will output the right format that you need. Most of the time this is enough for most of the people and they don't need anything else, but the problem is when the compatible slicer is bad, feature-less or you want to use other anyway. 
+
+There are "generic" slicers that work with a bunch of formats and the specific slicers that will work only with a brand printer, if you want to use another slicer that don't cover your printer needs then you just can't use it. 
+
 UVtools made that possible, unlocking the freedom of slicer choose. So you can use your favorite or best slicer to prepare the slices from the 3D object, export the file, open and convert with UVtools and print.
 
 # How to convert
 
-1. Open the input file
+1. Open the sliced input file on UVtools
 2. File -> Convert -> (Target Format)
 3. (Open the target file to verify)
 4. Print
