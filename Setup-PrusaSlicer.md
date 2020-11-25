@@ -10,7 +10,7 @@
 1. Regular updates
 1. Stable
 
-# How to use it
+# Setup
 1. Download: https://www.prusa3d.com/prusaslicer
 1. Install and start
 1. On configuration wizard select:
