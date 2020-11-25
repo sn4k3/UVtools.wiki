@@ -17,7 +17,7 @@
    1. **Prusa MSLA:** Original Prusa SL1 
    1. **SLA Materials:** Select all or only the ones you want to have (You can come back to select/deselect others)
    1. **View mode**: Expert mode
-   1. Click Finish and PrusaSlicer
+   1. Click Finish and close PrusaSlicer
 1. Open UVtools
     1. Go to: Menu -> Help -> Install profiles into PrusaSlicer
     1. Select all print profiles
