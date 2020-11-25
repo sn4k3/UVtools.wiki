@@ -19,10 +19,10 @@
    1. **View mode**: Expert mode
    1. Click Finish and PrusaSlicer
 1. Open UVtools
-1. Go to: Menu -> Help -> Install profiles into PrusaSlicer
-1. Select all print profiles
-1. Select the printers you wish to use
-1. Click install selected profiles
+    1. Go to: Menu -> Help -> Install profiles into PrusaSlicer
+    1. Select all print profiles
+    1. Select the printers you wish to use
+    1. Click install selected profiles
 1. Reopen PrusaSlicer and confirm if selected profiles are there
 1. Go to **Printer Settings:**
     1. Select your printer
