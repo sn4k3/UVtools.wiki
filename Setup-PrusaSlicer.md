@@ -1,5 +1,5 @@
 # Why use PrusaSlicer?
-1. Good slice quality
+1. Good slice quality (Less problems and accurate)
 1. Good auto support system
 1. Good manual support placement with painter tool
 1. Advanced options and freedom
