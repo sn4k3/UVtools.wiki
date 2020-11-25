@@ -38,4 +38,4 @@
     1. Save the new material
 1. Import object into plate and prepare your print
 1. Export the file to print as .sl1
-1. Continue here: https://github.com/sn4k3/UVtools/wiki/Sliced-File-Conversion
+1. Convert the .sl1 file to your printer correct format, continue here: https://github.com/sn4k3/UVtools/wiki/Sliced-File-Conversion
