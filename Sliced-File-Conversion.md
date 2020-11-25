@@ -8,10 +8,10 @@ UVtools made that possible, unlocking the freedom of slicer choose. So you can u
 
 # How to convert
 
-1. Open the sliced input file on UVtools
-2. File -> Convert -> (Target Format)
+1. Open the sliced file on UVtools
+2. On Menu -> File -> Convert -> (Target Format)
 3. (Open the target file to verify)
-4. Print
+4. Put the output file on a pen and print
 
 # Compatible formats
 See: https://github.com/sn4k3/UVtools#known-formats 
