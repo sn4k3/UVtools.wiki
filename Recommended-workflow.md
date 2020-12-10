@@ -10,4 +10,5 @@ UVtools has grown and now it has very functions which can intimidate new commers
 1. **(If you have a solid raft):** Go to: Tools – Raft relief, and hit apply. This will relief a solid raft with vent holes to reduce FEP suction, save resin and easier to remove the prints.
 1. **(If you print directly on plate):** Use “Morph - Erode” or “Pixel dimming” to offset the elephant foot, this requires a test per printer/resin/exposure time combo to find the optimal vale to use. 
 1. By now you have everything to get a successful print, send file to printer and start printing
+
 Notes: As you going you will notice that are things that you can improve on your workflow, like elephant foot and XY calibration, those can be inserted/fixed after the repairs are made.
