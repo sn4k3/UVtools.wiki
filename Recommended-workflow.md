@@ -21,7 +21,7 @@ UVtools has grown and now it has very functions which can intimidate new commers
               * If an island is a real potential problem you can use the pixel editor mode to add one or more supports to it, but keep in mind if you have a very large island maybe the best would be going back to slicer and fix from there.
               * Repeat these steps until you’ve cleared the list
          1. **Overhangs:**
-              * If you have overhands most of the time they represent a real problem, since their detection are more advanced and combined with islands, in this case overhangs indications are sweet spots for place supports, go to pixel editor mode and add supports on overhangs centers and arround with some good spacing.
+              * If you have overhands most of the time they represent a real problem, since their detection are more advanced and combined with islands, in this case overhangs indications are sweet spots for support placement, go to pixel editor mode and add supports on overhangs centers and arround if required with some spacing between.
               * As an alternative you can go back to slicer and add the supports there.
          1. **Last check:** Re-detect issues to be sure it's all handled and no leftovers, otherwise repeat the required steps.
 1. Go to: Tools – Calculator, change to Light-Off delay tab, and click on “Set these parameters on file”, this step will only be required on printers that support light-off delay. (If you latter change lift height and speed you need to re-run this). This will ensure resin is stabilized before start curing a new layer, resulting in better quality print.
