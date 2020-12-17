@@ -19,7 +19,7 @@ So from the previous options we can conclude that the method 3. and 4. are the w
 1. Analyze the output, check if the tests are what you desire and save the file
 1. Print the file, remove and clean the parts
 
-## Result analyze
+## Analyze the results
 
 Due to the nature of the shape, there are 3 edges that won't be considered, they will always have the elephant foot effect and those can be used as reference without having the original part. To analyze the results you should always look at the affected edges which are color marked below:
 
