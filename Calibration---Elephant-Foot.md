@@ -4,11 +4,11 @@ While most of the time it is unnoticeable and unimportant, it can pose a large p
 
 There are various ways to counter this problem:
 1. Design the model with a offset/chamfer on bottom layers (Hard - Unpratical)
-1. Tune exposure times and use the less possible time you can go with (Medium - Will not fix the problem completly)
+1. Tune exposure times and use the less possible time you can go with (Medium - Will not fix the problem completly, risk of not stick to the build plate)
 1. Offset bottom layers on slicer (Easy - pratical)
 1. Use UVtools to erode or dim bottom layers (Easy - pratical)
 
-So from the previous options we can conclude that the method 3. and 4. are the way to go, but there's still a problem, what the right value to use? Well this is where UVtools and this guide come in action:
+So from the previous options we can conclude that the method 3. and 4. are the way to go, but there's still a problem, what is the right value to use? Well this is where UVtools and this guide come in action:
 
 ## Preparation
 1. First prepare a dummy file, sliced in your slice of preference with the right settings for your printer, this file will be overwritten and blanked with the new calibration test. You can also use a old file that you no longer need, or an actual file but when saving the file use the "Save as" option to keep your original file.
