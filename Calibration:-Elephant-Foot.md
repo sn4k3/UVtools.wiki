@@ -76,9 +76,10 @@ Now that you have the values, what to do with them?
 **Dimming:**
 1. Keep the model information
 1. Better fine tunning, allowing to define a wall thickness and dim it to a brightness level
+1. Requires a compatible anti-aliased file format and printer
 1. More steps, "harder"
 
-Given that i'll recommend Wall Dimming, but pick whatever you fell best for you. If works for you, don't let others say otherwise.
+Given that i'll recommend Wall Dimming if your printer supports anti-aliased files, but pick whatever you fell best for you. If works for you, don't let others say otherwise.
 
 ## Just for curiosity
 
