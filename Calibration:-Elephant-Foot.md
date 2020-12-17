@@ -28,7 +28,7 @@ Due to the nature of the shape, there are 3 edges that won't be considered, they
 **Legend:**
 * UVtools EP = Elephant Foot test
 * x um = layer height in microns
-* s/s = Bottom exposure / Normal exposure
+* s/s = Bottom exposure / Normal exposure seconds
 * E: ni = Erode with n iterations
 * W: n  B: x = Dimming wall with n pixels at x brightness level
 
