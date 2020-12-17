@@ -1,8 +1,6 @@
 Sometimes when printing without a raft, with the model directly on build plate, you may notice that the bottom layers are slightly larger than the rest - this is the famous elephant's foot.
 
-While most of the time it is unnoticeable and unimportant, it can pose a large problem when printing objects for practical applications. It drastically decreases tolerances, making it much harder to fit pieces together. 
-
-This defect often arises in larger prints and higher bottom exposure times.
+While most of the time it is unnoticeable and unimportant, it can pose a large problem when printing objects for practical applications. It drastically decreases tolerances, making it much harder to fit pieces together. This defect often arises in larger prints and higher bottom exposure times.
 
 There are various ways to counter this problem:
 1. Design the model with a offset/chamfer on bottom layers (Hard - Unpratical)
