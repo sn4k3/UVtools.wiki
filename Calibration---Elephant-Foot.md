@@ -94,3 +94,5 @@ Given that i'll recommend Wall Dimming, but pick whatever you fell best for you.
 * Elephants can recognize 12 distinct tones of music and recreate melodies.
 * Elephants are the only non-human animals to mourn their dead, performing burial rituals and returning to visit graves. 
 * Elephants are one of the few species who can recognize themselves in the mirror.
+
+Elephants are amazing and deserve everyone respect, help save them and preserve the species.
