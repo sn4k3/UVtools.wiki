@@ -36,6 +36,7 @@ Due to the nature of the shape, there are 3 edges that won't be considered, they
 
 1. Order the parts from the Original to the more aggressive erode iteration and dim brightness (Use the number on top to keep same order)
 1. Start sequential comparing the parts, bottom layers must flush and align with the remaining layers or at least very close to, look from both front and back sides:
+   ![](https://github.com/sn4k3/UVtools/blob/master/wiki/calibration_elephant_foot_part.jpg?raw=true)
    1. Find for the best teeth alignment (Right side)
    1. Look inside the hole and check if is all way up/down same diameter
    1. Look at arc below the hole, it must align
