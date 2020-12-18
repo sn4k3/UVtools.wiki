@@ -26,6 +26,7 @@ Due to the nature of the shape, there are 3 edges that won't be considered, they
 ![](https://github.com/sn4k3/UVtools/blob/master/wiki/calibration_elephant_foot_output.png?raw=true)
 
 **Legend:**
+* n = Part number ordered
 * UVtools EP = Elephant Foot test
 * x um = layer height in microns
 * s/s = Bottom exposure / Normal exposure seconds
