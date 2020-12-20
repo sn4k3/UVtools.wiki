@@ -32,7 +32,7 @@ Dialog Example:
 1. Reopen the last printed file in UVtools
 1. Go to: "Calibration - XYZ Accuracy"
 1. Load the previous saved profile or input the same used settings
-1. Grab a good digital caliper and measure the X, Y, Z and input the results into UVtools step 2
+1. Grab a good digital caliper and measure the X, Y, Z and input the results into "Step 2"
 1. Automatically UVtools compares your measures with the expected size (not your input) and gives the "resultant scale factor"
 1. **If the scale factor is both 100%:** Then your part is on spec and nothing more is required, you can repeat test with a larger mass to verify for expansion if you want.
 1. **If any of the scale factor are other than 100%:**
@@ -56,13 +56,13 @@ Example of meassure:
 
 ## Can i run other tests and shapes?
 This tool is limited to the predefined tests, what if you want to run your shape or stl?
-This wizard is also an calculator, and can be used to validate external tests:
+This wizard is also an calculator, and can be used to validate external tests::
 
 1. Prepare your models on your default slicer.
 1. Print
 1. Open the file on UVtools
 1. Go to: "Calibration - XYZ Accuracy" 
-1. Put in the original object XYZ size you want to validate
-1. Grab a good digital caliper and measure the X, Y, Z and input the results into UVtools step 2
+1. Put in the original object X, Y, Z size that you want to validate in "Step 1" 
+1. Grab a good digital caliper and measure the X, Y, Z and input the results into "Step 2"
 1. Automatically UVtools compares your measures with the expected size (not your input) and gives the "resultant scale factor"
 1. This will validate objects sliced and printed from other programs, so the usage is not limited to UVtools own tests
