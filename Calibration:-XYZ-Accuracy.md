@@ -58,7 +58,7 @@ Example of meassure:
 This tool is limited to the predefined tests, what if you want to run your shape or stl?
 This wizard is also an calculator, and can be used to validate external tests:
 
-1. Prepare your models on your default slicer.
+1. Prepare your models on your default slicer
 1. Print
 1. Open the file on UVtools
 1. Go to: "Calibration - XYZ Accuracy" 
