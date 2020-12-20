@@ -1,6 +1,6 @@
 When is required to print with accuracy you must make sure that the printed object in X, Y and Z axis are in spec with the designed/expected size.
 
-The inaccuracy can come from various factors:
+The inaccuracy can come from multiple sources:
 
 1. Wrong resolution
 1. Wrong display width and/or display height
