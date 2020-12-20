@@ -53,3 +53,16 @@ Example of meassure:
 <img src="https://github.com/sn4k3/UVtools/blob/master/wiki/calibration_xyz_x.jpg?raw=true" height="200">
 <img src="https://github.com/sn4k3/UVtools/blob/master/wiki/calibration_xyz_y.jpg?raw=true" height="200">
 <img src="https://github.com/sn4k3/UVtools/blob/master/wiki/calibration_xyz_z.jpg?raw=true" height="200">
+
+## Can i run other tests and shapes?
+This tool is limited to the predefined tests, what if you want to run your shape or stl?
+This wizard is also an calculator, and can be used to validate external tests:
+
+1. Prepare your models on your default slicer.
+1. Print
+1. Open the file on UVtools
+1. Go to: "Calibration - XYZ Accuracy" 
+1. Put in the original object XYZ size you want to validate
+1. Grab a good digital caliper and measure the X, Y, Z and input the results into UVtools step 2
+1. Automatically UVtools compares your measures with the expected size (not your input) and gives the "resultant scale factor"
+1. This will validate objects sliced and printed from other programs, so the usage is not limited to UVtools own tests
