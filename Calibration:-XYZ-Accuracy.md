@@ -56,7 +56,7 @@ Example of meassure:
 
 ## Can i run other tests and shapes?
 This tool is limited to the predefined tests, what if you want to run your shape or stl?
-This wizard is also an calculator, and can be used to validate external tests::
+This wizard is also an calculator, and can be used to validate external tests:
 
 1. Prepare your models on your default slicer.
 1. Print
