@@ -62,7 +62,7 @@ This wizard is also an calculator, and can be used to validate external tests:
 1. Print
 1. Open the file on UVtools
 1. Go to: "Calibration - XYZ Accuracy" 
-1. Put in the original object X, Y, Z size that you want to validate in "Step 1" 
+1. Put in the original designed object X, Y, Z size that you want to validate in "Step 1" 
 1. Grab a good digital caliper and measure the X, Y, Z and input the results into "Step 2"
 1. Automatically UVtools compares your measures with the expected size (not your input) and gives the "resultant scale factor"
 1. This will validate objects sliced and printed from other programs, so the usage is not limited to UVtools own tests
