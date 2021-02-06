@@ -3,6 +3,7 @@ More printers are compatible, but this is the list we know so far.
 **Please note you need to have your printer firmware up to date!**
 
 * All printers that really follow a gcode file
+* All printers with generic chitu firmware >= version 4.3.9
 * Phrozen Sonic Mini 4K
 * Phrozen Sonic 4K
 * Elegoo Saturn
