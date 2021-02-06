@@ -1,6 +1,6 @@
-This printers are the known to work with per layer settings and advanced tools like Dynamic layer heights.
-More will be compatible but this is the list we know for now.
-Please note you need to have your printer firmware up to date
+This are the known printers to work with per layer settings and advanced tools like Dynamic layer heights, or other tools that change each layer parameters individually.
+More printers are compatible, but this is the list we know so far.
+**Please note you need to have your printer firmware up to date!**
 
 * All printers that really follow a gcode file
 * Phrozen Sonic Mini 4K
