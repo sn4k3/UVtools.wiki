@@ -10,3 +10,25 @@ More printers are compatible, but this is the list we know so far.
 * Elegoo Mars 2 Pro
 * Nova3D Bene 4
 * Nova3D Elfin2 Mono SE
+
+# How to test if your printer is compatible:
+
+1. Slice any file
+1. Open file on UVtools
+1. Go to: Tools - Edit Print Parameters
+1. Tick the "Change settings per a layer range"
+1. Untick the "Synchronize"
+1. Select - All Layers
+1. On "From", start at layer 1
+1. On "Exposure time" set to 2 seconds
+1. Hit apply 
+1. Save file and transfer to printer
+1. Remove the vat from printer
+1. Start the print job
+
+## What to expect
+
+- If your printer is **unable**, then it will print the layers as configured on slicer, with the global bottom exposure for bottoms and normal exposure for other layers. The 2s exposure from second layer and forward won't be respected.
+- If your printer is **able**, the first layer should exposure for the time set on slicer for bottom layers, but all the rest layers should exposure with 2 seconds.
+
+If you find your printer compatible and not on the list, please report so we can add.
