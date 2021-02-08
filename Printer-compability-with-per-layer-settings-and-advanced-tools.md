@@ -13,7 +13,7 @@ More printers are compatible, but this is the list we know so far.
 
 # How to test if your printer is compatible:
 
-1. Slice any file
+1. Slice or re-use any file
 1. Open file on UVtools
 1. Go to: Tools - Edit Print Parameters
 1. Tick the "Change settings per a layer range"
