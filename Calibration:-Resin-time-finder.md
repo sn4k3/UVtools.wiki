@@ -1,6 +1,8 @@
 # Things you must know before run this test
 
 1. This test have small features that will fail to print on purpose in order to validate under and over exposure, keep in mind that you will have floating cured bits of resin on tank after run, always clean and recover those bits after and every test. Can be with a plastic spatula, no filtering required. Also use the spatula to scrape FEP, make sure no cured resin got stick at it.
+1. The dialog has to many options, if you are unsure just use the defaults and only tweak the commun values
+1. Only use the advanced features of the dialog if you know they are compatible with your printer
 
 # Analyze the results
 
