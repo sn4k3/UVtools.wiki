@@ -1,4 +1,4 @@
-# Things you must know
+# Things you must know before run this test
 
 1. This test have small features that will fail to print on purpose in order to validate under and over exposure, keep in mind that you will have floating cured bits of resin on tank after run, always clean and recover those bits after and every test.
 
