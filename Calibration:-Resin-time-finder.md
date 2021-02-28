@@ -69,3 +69,4 @@ The zebra bars have a known spacing and bar size, after cure the piece you can m
 
 * Often the more resolution your printer has the smaller the pixel size, so a 4px on a 4K display (eg. 35um per pixel) can fail to print while on FullHD screens it may survive (eg. 50um per pixel). Larger areas will survive better.
 * You can use the Text to input your own marking, for example, you can use it to engrave the used resin name, eg: "EPAX HARD BLUE" and still add some validation symbols like "%&#"
+* I always recommend you use the "Unit of meassure" to "Pixel", to ensure a better test with pixel perfect features.
