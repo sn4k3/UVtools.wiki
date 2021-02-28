@@ -75,4 +75,5 @@ The zebra bars have a known spacing and bar size, after cure the piece you can m
 
 Open on a new window and zoom
 
-1. ![Pillars](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/calibration_resinfinder_sample1.jpg)
+1. https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/calibration_resinfinder_sample1.jpg
+![Sample1](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/calibration_resinfinder_sample1.jpg)
