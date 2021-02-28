@@ -4,7 +4,7 @@
 1. The dialog have many options, most don't require changes, if you are unsure just use the defaults and only tweak the commun properties.
 1. Only use the advanced features of the dialog if you know they are compatible with your printer: https://github.com/sn4k3/UVtools/wiki/Printer-compability-with-per-layer-settings-and-advanced-tools
 1. If you use multiple tests on same plate, make sure to distribute the parts even on the plate, use the left/right margin to adjust that and make them center most.
-1. Be carefull at clean/wash the parts, small details can easy break, take a picture of it before or just renember the present features, don't attempt brush clean at tiny pillars.
+1. Be carefull at clean/wash the parts, small details can easy break, take a picture of it before or just renember the present features, don't attempt to brush clean at tiny pillars.
 1. Read all this guide before do anything else.
 
 # Analyze the results
