@@ -65,8 +65,9 @@ Depending on the configuration you used some features must print while others do
 
 The zebra bars have a known spacing and bar size, after cure the piece you can measure them with an digital caliper and validate the printed size. Allow some error from caliper.
 
-# Other notes
+# Other notes / things you should know
 
+* This guide aims for the best part size accuracy with the least possible exposure time. If you don't require extreme part accuracy, tight fits, snaps, etc, you can overexpouse just by a little bit to ensure stronger supports/model and print success, it will also help to smooth the model.
 * Often the more resolution your printer has the smaller the pixel size, so a 4px on a 4K display (eg. 35um per pixel) can fail to print while on FullHD screens it may survive (eg. 50um per pixel). Larger areas will survive better.
 * You can use the Text to input your own marking, for example, you can use it to engrave the used resin name, eg: "EPAX HARD BLUE" and still add some validation symbols like "%&#"
 * I always recommend you use the "Unit of meassure" to "Pixel", to ensure a better test with pixel perfect features.
