@@ -10,8 +10,11 @@ More printers are compatible, but this is the list we know so far.
 * Elegoo Saturn
 * Elegoo Mars 2 Pro
 * Creality LD 006
-* Nova3D Bene 4
+* Nova3D Elfin
 * Nova3D Elfin2 Mono SE
+* Nova3D Bene4
+* Nova3D Bene4 Mono
+
 
 # How to test if your printer is compatible:
 
