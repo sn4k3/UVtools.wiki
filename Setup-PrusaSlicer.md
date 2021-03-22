@@ -39,4 +39,4 @@
 1. Import object into plate and prepare your print
 1. Export the file to print as .sl1
 1. Convert the .sl1 file to your printer correct format: https://github.com/sn4k3/UVtools/wiki/Sliced-File-Conversion 
-   (Note: Current UVtools version auto convert .sl1 files to the correct output so this step is not required)
+   (Note: Currently the .sl1 files are auto converted to the correct output once open on UVtools so this step is not required)
