@@ -4,17 +4,17 @@ More printers are compatible, but this is the list we know so far.
 
 * All printers that really follow a gcode file (UVtools GCode tab, if text is present then is compatible)
 * All printers with generic chitu firmware >= version 4.3.9
-* Phrozen Sonic Mini 4K
-* Phrozen Sonic 4K
-* Phrozen Mighty 4K
-* Elegoo Saturn
-* Elegoo Mars 2 Pro
-* Creality LD 006
-* Nova3D Elfin
-* Nova3D Elfin2 Mono SE
-* Nova3D Bene4
-* Nova3D Bene4 Mono
-* Uniz IBEE
+* Phrozen Sonic Mini 4K [ctb]
+* Phrozen Sonic 4K [ctb]
+* Phrozen Mighty 4K [ctb]
+* Elegoo Saturn [ctb]
+* Elegoo Mars 2 Pro [ctb]
+* Creality LD 006 [ctb]
+* Nova3D Elfin [cws - gcode]
+* Nova3D Elfin2 Mono SE [cws - gcode]
+* Nova3D Bene4 [cws - gcode]
+* Nova3D Bene4 Mono [cws - gcode]
+* Uniz IBEE [zcodex - gcode]
 
 # How to test if your printer is compatible:
 
