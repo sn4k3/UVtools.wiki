@@ -14,7 +14,7 @@ More printers are compatible, but this is the list we know so far.
 * Nova3D Elfin2 Mono SE [cws - gcode]
 * Nova3D Bene4 [cws - gcode]
 * Nova3D Bene4 Mono [cws - gcode]
-* Uniz IBEE [zcodex - gcode]
+* Uniz IBEE [zcode - gcode]
 
 # How to test if your printer is compatible:
 
