@@ -31,9 +31,21 @@ More printers are compatible, but this is the list we know so far.
 1. Remove the vat from printer
 1. Start the print job
 
+As alternative:
+1. Download this script: https://raw.githubusercontent.com/sn4k3/UVtools/master/UVtools.ScriptSample/ScriptTestPerLayerSettingsSample.cs
+1. Load a file that you previous printed into UVtools
+1. Run this script via Tools - Scripting
+1. Go to File -> Save As, and give it a new name
+1. Remove printer VAT and head/plate
+1. Print the created file and observe the printer LCD and movements:
+* First layer must show the whole face and do the normal lift sequence and raise to the next layer.
+* Then all the renaming layers should print one object per layer at same height, if not, then your printer is not able.
+Note: Look at printer screen to confirm the layer position, exposure time is set to 5s.
+If you find yours compatible and not on the official list, please report to us.
+
 ## What to expect
 
-- If your printer is **unable**, then it will print the layers as configured on slicer, with the global bottom exposure for bottoms and normal exposure for other layers. The 2s exposure from second layer and forward won't be respected.
-- If your printer is **able**, the first layer should exposure for the time set on slicer for bottom layers, but all the rest layers should exposure with 2 seconds.
+* If your printer is **unable**, then it will print the layers as configured on slicer, with the global bottom exposure for bottoms and normal exposure for other layers. The 2s exposure from second layer and forward won't be respected.
+* If your printer is **able**, the first layer should exposure for the time set on slicer for bottom layers, but all the rest layers should exposure with 2 seconds.
 
 If you find your printer compatible and not on the list, please report so we can add.
