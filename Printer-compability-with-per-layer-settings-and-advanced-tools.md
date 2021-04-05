@@ -40,7 +40,7 @@ As alternative:
 1. Print the created file and observe the printer LCD and movements:
 * First layer must show the whole face and do the normal lift sequence and raise to the next layer.
 * Then all the renaming layers should print one object per layer at same height, if not, then your printer is not able.
-Note: Look at printer screen to confirm the layer position, exposure time is set to 5s.
+* Note: Look at printer screen to confirm the layer position, exposure time is set to 5s.
 If you find yours compatible and not on the official list, please report to us.
 
 ## What to expect
