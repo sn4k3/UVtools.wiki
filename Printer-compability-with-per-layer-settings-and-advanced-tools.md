@@ -9,6 +9,7 @@ More printers are compatible, but this is the list we know so far.
 * Phrozen Mighty 4K [ctb]
 * Elegoo Saturn [ctb]
 * Elegoo Mars 2 Pro [ctb]
+* Anycubic Photon S [pws]
 * Creality LD 006 [ctb]
 * Nova3D Elfin [cws - gcode]
 * Nova3D Elfin2 Mono SE [cws - gcode]
