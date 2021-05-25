@@ -4,6 +4,8 @@ More printers are compatible, but this is the list we know so far.
 
 * All printers that really follow a gcode file (UVtools GCode tab, if text is present then is compatible)
 * All printers with generic chitu firmware >= version 4.3.9
+* Epax E6 [ctb]
+* Epax E10 [ctb]
 * Phrozen Sonic Mini 4K [ctb]
 * Phrozen Sonic 4K [ctb]
 * Phrozen Mighty 4K [ctb]
