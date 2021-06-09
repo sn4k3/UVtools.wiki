@@ -51,6 +51,6 @@ More printers are compatible, but this is the list we know so far.
 * First layer must show the whole face and do the normal lift sequence and raise to the next layer.
 * Then all the renaming layers should print one object per layer at same height, if not, then your printer is not able.
 * Note: Look at printer screen to confirm the layer position, exposure time is set to 5s on first two layers, and 10s on remaining layers. When a layer start to exposure, count out loud the seconds, should be 5s for the first two, and 10s for the 3rd and on layers.
-* If the time match then your printer is compatible, otherwise if all layers took about 5s then your printer is not compatible.
+* If the time match then your printer is compatible, otherwise if all layers took around 5s then your printer is not compatible.
 
 If you find your printer compatible and not on the list, please report so we can add.
