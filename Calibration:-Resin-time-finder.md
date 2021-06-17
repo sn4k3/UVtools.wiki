@@ -1,4 +1,4 @@
-Video: https://www.youtube.com/watch?v=lRbZw6GbGCI (Don't skip this reading!)
+Video: https://youtu.be/lRbZw6GbGCI (Don't skip this reading!)
 
 # Things you must know before run this test
 
