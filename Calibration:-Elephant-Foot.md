@@ -60,12 +60,10 @@ Now that you have the values, what to do with them?
     1. Save a profile with printer name, resin name for latter re-use and reference
     1. Hit apply - done
 1. If you goes with **Dimming**:
-    1. Go to: Tools - Pixel dimming
-    1. Select bottom layers
+    1. Go to: Tools - Pixel arithmetic
+    1. Click "Elephant foot compensation" preset
     1. Put the wall thickness given from the calibration part (W)
-    1. Select "Dim only walls"
     1. Put the brightness given from the calibration part (B)
-    1. Click "Solid"
     1. Save a profile with printer name, resin name for latter re-use and reference
     1. Hit apply - done
 
