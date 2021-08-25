@@ -2,7 +2,7 @@
 What are they for? Should i use it? Which values?
 
 # Wait/Rest times
-The new rest time settings introduced on Chitubox v1.9.0 are very important and useful, let's find out why:
+The new rest time settings introduced on Chitubox v1.9.0 are very important and the most useful new feature, let's find out why:
 
 ## The problem:
 When the build plate lifts and then retracts into the VAT, the cured object and/or plate will produce 
