@@ -106,8 +106,8 @@ Well, the TSMC itself is the wrong solution! Useless, dumb, stupid, non-sense an
 
 [![TSMC-COMPARE](https://github.com/sn4k3/UVtools/raw/master/wiki/TSMC-COMPARE.png)](https://github.com/sn4k3/UVtools/raw/master/wiki/TSMC-COMPARE.png)
 
-Now do you see, does it make sense to you? Instead of making this a whole smooth movement they are ruining it, adding a ton of extra time to process… In my overkill example you are wasting 39s when you can spare 15s with the good TSMC and only waste 24s in total. Of course, in a real print you will not have such high times but still you will lose seconds when could be much better! Again, non-sense!  
+Now do you see? Does it make sense to you? Instead of making this a whole smooth movement they are ruining it, adding a ton of extra time to process… In my overkill example you are wasting 39s when you can spare 15s with the good TSMC and only waste 24s in total. Of course, in a real print you will not have such high times but still you will lose some seconds when could be much better/optimized! Again, non-sense crap!  
 Even if they implemented a good TSMC, this still not the ideal solution to the problem!  
-As I’m already sick to speak in it and see people to praise and cry for this **** I will stop here and get you to the real solution!
+And as I’m already sick to speak in it and see people to praise and cry for this **** I will stop here and get you to the real solution!
 ## The good solution
 Coming soon!
