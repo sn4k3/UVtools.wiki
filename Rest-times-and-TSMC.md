@@ -103,7 +103,9 @@ Well, the TSMC itself is the wrong solution! Useless, dumb, stupid, non-sense an
 1. After the layer peels (detach from FEP) you don’t need any additional lift. Serious! If your layer detaches at 1mm for example, why you want go like 2+5mm? This is just stupid and wasting your printer precious time. We always give a margin to be sure, but like instead of 7mm go 3mm or 4mm, but having an additional lift for that is just non-sense.
 2. Wastes a ton of additional time. 
 3. The movement implementation is wrong (they are too lazy to do better), because first lift will start, accelerates to the target height/speed and then deaccelerates to finish that lift, head stops, then repeat the process for the next lift, and repeat for the next two retracts. The problem here is that each lift/retract is single movement, they are stopping the head in each movement when this should be a whole/one smooth movement without any stop in between, this will just waste time and make the TSMC even more stupid and useless than never. Don’t get it yet? Well, I have made an illustration that worth a million words: (Hint: you are on the blue team)
+
 [![TSMC-COMPARE](https://github.com/sn4k3/UVtools/raw/master/wiki/TSMC-COMPARE.png)](https://github.com/sn4k3/UVtools/raw/master/wiki/TSMC-COMPARE.png)
+
 Now do you see? Instead of making this a whole smooth movement they are ruining it, adding a ton of extra time to process, in my overkill example you are wasting 39s when you can spare 15s with the good TSMC and waste only 24s in total. Of course, in real print you will not have such high times but still you will lose seconds when this could be much better! Again, non-sense!
 3. Even if they implemented a good TSMC, this still not the ideal solution to the problem! (Will see latter why).
 As I’m already sick to speak in it and see people to praise and cry for this **** I will stop here and get you to the real solution!
