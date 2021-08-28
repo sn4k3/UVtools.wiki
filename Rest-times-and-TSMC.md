@@ -139,7 +139,8 @@ First you need to know there are variables into acceleration equation:
 It can also be known as the minimum speed your print head will slow down before initiating speed in a different direction. Think of it like a car driving straight, then slowing down before a turn.If Jerk is high, your print head won’t slow down as much before making the directional change. When the print head is told to change speed and direction, if the difference in speed calculations is less than the specified Jerk value, it should happen ‘instantaneously’.  
 **Higher Jerk values gives you:**
 - Reduced printing times
-- Increased vibrations from rapid changes in direction
+- Increased vibrations from rapid changes in direction  
+
 **Lower Jerk values gives you:**
 - Less mechanical stresses to your printer
 - Smoother movements
