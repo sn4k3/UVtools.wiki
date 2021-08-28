@@ -1,5 +1,5 @@
 **This guide is a walkthrough in new features of Rest times and TSMC.**  
-What are they for? Should i use it? Which values? Are you ruining your life? Probably...
+What are they for? Should i use it? Which values? Are you ruining your life? Most likely...
 
 # Wait/Rest times
 The new rest time settings introduced on Chitubox v1.9.0 are very important and the most useful new feature, let's find out why:
