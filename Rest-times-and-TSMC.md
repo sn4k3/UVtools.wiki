@@ -1,4 +1,4 @@
-**This guide is a walkthrough in new features of Rest times and TSMC.**  
+**This guide is a walkthrough in new features of Rest times and TSMC available on Chitubox v1.9.0 and CTBv4.**  
 What are they for? Should i use it? Which values? Are you ruining your life? Most likely...
 
 # Wait/Rest times
