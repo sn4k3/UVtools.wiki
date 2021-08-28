@@ -111,20 +111,22 @@ Even if they implemented a good TSMC, this still not the ideal solution to the p
 And as I’m already sick to speak in it and see people to praise and cry for this **** I will stop here and get you to the real solution!
 
 ## The correct solution
-
 The real solution to the problem and all you needs is to adjust the acceleration value into the printer EEPROM (If able to) and use only 1 lift sequence with the optimal height and “high” speed (150mm/min to 300mm/min). 
 
 The acceleration value tells the printer how fast it can reach the desired speed, in other words, the more acceleration you have, less time it took to reach the maximum speed. To understand better, think like your printer Z motor is like your car, when you start driving you can’t start at 100km/h in that instant, you need to accelerate from 0km/h until you reach the 100km/h, and that takes time! The printer acceleration value works like your car gas pedal, the harder you press the faster you reach the desired speed, but if you soft press it will take much more time to reach the desired speed. Also, if you hit the gas pedal to the limit very fast, something bad can happen, like car starts to skate, you can lose control, bump into something, etc. For the printer a very fast acceleration also has bad effects, like: Lose steps, layer detach or in worst case damage fep or something else.
 
 To understand better the acceleration lets see the following graphs:
  [![accelerations](https://github.com/sn4k3/UVtools/raw/master/wiki/accelerations.png)](https://github.com/sn4k3/UVtools/raw/master/wiki/accelerations.png)
+
 There are two some different acceleration profiles:
-(a) **Constant linear acceleration:** Acceleration keeps same value in entire time (No change over time), speed increases over time in a linear way. 
-(b) **Variable linear acceleration:** Acceleration changes with time, as time goes the acceleration starts to increase/decrease as it get closer to the target speed.
-(c) **Variable dynamic acceleration** Acceleration changes with time, as time goes the acceleration starts to increase/decrease as it get closer to the target speed, but it attempts to burst the acceleration to get a more aggressive speed line where starts slower, bump to fast and then start to smooth the speed as it get closer to the target speed.
+
+(a) **Constant linear acceleration:** Acceleration keeps same value in entire time (No change over time), speed increases over time in a linear way.  
+(b) **Variable linear acceleration:** Acceleration changes with time, as time goes the acceleration starts to increase/decrease as it get closer to the target speed.  
+(c) **Variable dynamic acceleration** Acceleration changes with time, as time goes the acceleration starts to increase/decrease as it get closer to the target speed, but it attempts to burst the acceleration to get a more aggressive speed line where starts slower, bump to fast and then start to smooth the speed as it get closer to the target speed.  
 (d) **Multi-constant linear acceleration:** Multiple (a) profiles over time.
 
-Of course, there are more profiles, but this will give you an overview of some basic types. By looking at graph and observing printer movements you may realize that they use a acceleration type like (b), it start to accelerate from stand still in a smooth speed increment, then when speed is reach it will keep constant and them when movement is about to end it start to deaccelerate in same way. 
+
+Of course, there are more profiles, but this will give you an overview of some basic types. By looking at graph and observing printer movements you may realize that they use a acceleration type like (b), it start to accelerate from stand still in a smooth speed increment, then when speed is reach it will keep constant and then, when movement is about to end it start to deaccelerate in same way toward to 0mm/min. 
 
 Can you realize already? If we can change how fast the few millimeters behave why do we need multi lifts wasting your time and print cycles? It’s really a shame that most manufactures don’t know **** about their machines, acceleration values are large and then you need either to slow down the lift or go with TSMC crap. All you need is tune the acceleration value, to when it starts to increase speed, it does slower and when it passes the peel height it does in a convenient speed for the peel at that stage, this mean, speed will not matter much after that, you can really use 300mm/min everywhere because it will never reach that speed after all, as you need time to reach the desired speed with a low height you can never hit those speeds.
 
