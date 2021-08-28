@@ -175,7 +175,8 @@ If you are unable to change the acceleration settings via gcode there still one 
 5. Do the same for lift speed, low mass can lift faster and high mass slower, so pick a high speed and put into lift speed maximum field
 6. Click on “Largest” button, that goes to the largest layer in mass and repeat 4. And 5. but set the to the opposite field
 7. All done, now you have the down and upper limit of your lifts and UVtools will calculate and optimize all layers with that into consideration, larger masses will lift more at slower speed while smaller masses lift less at higher speed, and all in between will be co-related.
-**Warning:** The thicker and vicious the resin is, you will need more lift height and less speed!
+
+**Warning:** The thicker and vicious the resin is, you will need more lift height and less speed!  
 If you able to understand and do this you will have a very optimized workflow that will give you:
 1. Overall print speed
 2. Better print quality
