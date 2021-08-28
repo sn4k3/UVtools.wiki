@@ -118,7 +118,7 @@ The acceleration value tells the printer how fast it can reach the desired speed
 To understand better the acceleration lets see the following graphs:
  [![accelerations](https://github.com/sn4k3/UVtools/raw/master/wiki/accelerations.png)](https://github.com/sn4k3/UVtools/raw/master/wiki/accelerations.png)
 
-There are two some different acceleration profiles:
+There are some different acceleration profiles:
 
 (a) **Constant linear acceleration:** Acceleration keeps same value in entire time (No change over time), speed increases over time in a linear way.  
 (b) **Variable linear acceleration:** Acceleration changes with time, as time goes the acceleration starts to increase/decrease as it get closer to the target speed.  
