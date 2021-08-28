@@ -150,7 +150,7 @@ Common values go from 8mm/s to 10mm/s
 If manufacture don’t share the original .gcode file, will be very hard to know the defaults, but the more probable are those settings are too aggressive and tuned for speed and bad quality.  
 To change those values you need to prepare a file.gcode and print it on the printer:
 ```
-M8006 I1   ; Maximum starting speed mm/s
+M8006 I0.7 ; Maximum starting speed mm/s
 M8007 I0.4 ; Jerk mm/s
 M8008 I400 ; Acceleration mm/s2
 M8013 I5   ; maximum speed of Z motion mm/s
