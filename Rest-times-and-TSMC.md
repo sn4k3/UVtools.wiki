@@ -36,7 +36,7 @@ UVtools by default set light-off accordingly + 3s if you open a file there and w
 on and light-off comes not set (0) on the file. Still, this automation happens only once, and if you change 
 lift height or any other parameter via UVtools it will not recalculate the value. 
 
-## The good solution:
+## The correct solution:
 With the introduction of the new firmware and CTBv4 is now possible to use an alternative to the 
 light-off delay, that is the rest times. Rest times now do exactly what you need, you choose a time to wait 
 before a action and that time is the real time without any other considerations. So, if you want to wait 3s 
@@ -110,7 +110,7 @@ Now do you see? Does it make sense to you? Instead of making this a whole smooth
 Even if they implemented a good TSMC, this still not the ideal solution to the problem!  
 And as I’m already sick to speak in it and see people to praise and cry for this **** I will stop here and get you to the real solution!
 
-## The good solution
+## The correct solution
 
 The real solution to the problem and all you needs is to adjust the acceleration value into the printer EEPROM (If able to) and use only 1 lift sequence with the optimal height and “high” speed (150mm/min to 300mm/min). 
 
