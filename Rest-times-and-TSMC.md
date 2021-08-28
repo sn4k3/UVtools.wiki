@@ -140,7 +140,6 @@ It can also be known as the minimum speed your print head will slow down before 
 **Higher Jerk values gives you:**
 - Reduced printing times
 - Increased vibrations from rapid changes in direction  
-
 **Lower Jerk values gives you:**
 - Less mechanical stresses to your printer
 - Smoother movements
