@@ -132,6 +132,7 @@ Can you realize already? If we can change how fast the few millimeters behave wh
 
 ### How to tune acceleration
 (This guide should be universal, but we never know, some firmware will not able to change it or use another command to do such!)
+
 First you need to know there are two variables into acceleration equation:
 1. Maximum starting speed: When the movement speed exceeds this speed, it will start at this speed. This speed is mainly to limit and prevent loss of step.
 2. **Jerk:** The Jerk setting measures the speed at which your print head moves from its still position. The higher the setting, the faster it will move off from a stable position, the lower the setting, the slower it will move off from a stable position.  
