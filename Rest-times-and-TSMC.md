@@ -145,7 +145,7 @@ It can also be known as the minimum speed your print head will slow down before 
 - Smoother movements
 - Less noise from your printer
 - Less lost steps as you may get with higher values.
-Common values go from 8mm/s to 10mm/s
+Common values go from 0.4mm/s to 0.8mm/s
 3. **Acceleration:** How fast speed increment/decrement over time. Common values go from 800mm/s2 to 1000mm/s2
 If manufacture don’t share the original .gcode file, will be very hard to know the defaults, but the more probable are those settings are too aggressive and tuned for speed and bad quality.  
 To change those values you need to prepare a file.gcode and print it on the printer:
