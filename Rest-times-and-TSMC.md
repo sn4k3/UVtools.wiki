@@ -148,17 +148,17 @@ It can also be known as the minimum speed your print head will slow down before 
 Common values go from 0.4mm/s to 0.8mm/s
 3. **Acceleration:** How fast speed increment/decrement over time. Common values go from 800mm/s2 to 1000mm/s2
 If manufacture don’t share the original .gcode file, will be very hard to know the defaults, but the more probable are those settings are too aggressive and tuned for speed and bad quality.  
-To change those values you need to prepare a file.gcode and print it on the printer:
+To change those values you need to prepare a file.gcode and print it on the printer, here my starting point script:
 ```
 M8006 I0.7 ; Maximum starting speed mm/s
 M8007 I0.4 ; Jerk mm/s
 M8008 I400 ; Acceleration mm/s2
 M8013 I5   ; maximum speed of Z motion mm/s
-M8500      ; save configuration permanently
+M8500      ; save configuration permanently`
 ```
-If you compare this configuration with other original manufacture configuration you will see a huge difference on values, mostly they don’t know what they are doing, others uses FDM settings in here 🤦‍♂️ For example, see this shame: https://github.com/elegoogroup/ELEGOO-Mars-Machine-Parameters/blob/master/ELEGOO%20Mars%20Machine%20Parameters.gcode
+If you compare this configuration with other original manufacture configuration you will see a huge difference on values, mostly they don’t know what they are doing, others uses FDM settings in here 🤦‍♂️ For example, see this shame: https://github.com/elegoogroup/ELEGOO-Mars-Machine-Parameters/blob/master/ELEGOO%20Mars%20Machine%20Parameters.gcode and compare 😐
 
-While these settings slow down your print compared with the original and 1 lift sequence it still wins over TSMC times and is able to finish the print soon with more quality! 
+While my settings slow down your print compared with the original and 1 lift sequence it still wins over TSMC times and is able to finish the print soon with more quality! 
 
 You are free to test and change those values, it will not fit everyone, nothing better than run some dry tests without VAT and see how it goes with your liftings. The settings I post are conservative for quality and to solve the problem. This is anti VROOM and serious VROOM print faster but at a cost. Is up to you what you are after, speed or quality and peace of mind.  
 
@@ -185,4 +185,4 @@ If you able to understand and do this you will have a very optimized workflow th
 6. More success 
 7. Shame to others who fail to do this
 
-**Bottom line:** When someone introduce a new feature that doesn’t mean better, you need to think with your head and analyze the effect/results in real life and compare with other solutions. TSMC to the grave!
+**Bottom line:** When someone introduce a new feature that doesn’t mean better, you need to think with your head and analyze the effect/results in real life and compare with other solutions. TSMC to the grave and give your printer the respect she deserves!
