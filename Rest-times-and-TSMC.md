@@ -157,6 +157,11 @@ M8008 I400 ; Acceleration mm/s2
 M8013 I5   ; maximum speed of Z motion mm/s
 M8500      ; save configuration permanently
 ```
+1. Put the file in the printer USB drive [(Click to download)](https://github.com/sn4k3/UVtools/raw/master/wiki/uvtools_acceleration.gcode)
+2. Print the file
+3. Reboot the printer to fetch the new configuration
+
+
 If you compare this configuration with other original manufacture configuration you will see a huge difference on values, mostly they don’t know what they are doing, others uses FDM settings in here 🤦‍♂️ For example, see this insane shame: https://github.com/elegoogroup/ELEGOO-Mars-Machine-Parameters/blob/master/ELEGOO%20Mars%20Machine%20Parameters.gcode and compare 😐
 
 While my settings slow down your print compared with the original and 1 lift sequence it still wins over TSMC times and is able to finish the print soon with more quality! 
