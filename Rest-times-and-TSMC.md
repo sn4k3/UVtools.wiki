@@ -67,7 +67,8 @@ it will introduce the same problem, so don't worth to wait any time in this stag
 dip back into VAT? Again, I see no point here. But the funny thing are some people using this field to set 
 the larger wait time of all the others, so the most useless field is getting more attention, 
 I can't understand why... 
-My advice is to never use this and spare yourself some time, set this field to 0s!
+My advice is to never use this if you can and spare yourself some time, set this field to 0s!  
+» Tiernan raised a good point here: "The only thing I can think of where the rest after lift time is useful is if you've got super viscous resin and want to let it flow back in the vat where the model was more before the retraction, or when printing with some clear resins to let the uncured resin fall off the model more (this is handy with clear resins as sometimes the uncured resin is slightly exposed through the model itself which if not moved after a few layers will completely solidify and ruin details on the build plate side)".
 
 3. **Rest time after retract:** Time to wait after the retract is completed and plate is on the layer cure 
 Z position, this is also known as the wait time before cure the layer. Before cure a layer this field will 
