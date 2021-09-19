@@ -4,6 +4,7 @@ More printers are compatible, but this is the list we know so far.
 
 - All printers that really follow a gcode file (UVtools GCode tab, if text is present then is compatible)
 - All printers with generic chitu firmware >= version 4.3.9
+- All printers that support CTBv4 (Chitubox v1.9.0)
 - Epax E6 [ctb]
 - Epax E10 [ctb]
 - Phrozen Sonic Mini 4K [ctb]
@@ -20,6 +21,7 @@ More printers are compatible, but this is the list we know so far.
 - Nova3D Bene4 [cws - gcode]
 - Nova3D Bene4 Mono [cws - gcode]
 - Uniz IBEE [zcode - gcode]
+- Voxelab Proxima [ctb]
 
 # How to test if your printer is compatible:
 
