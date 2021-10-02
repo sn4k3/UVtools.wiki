@@ -7,9 +7,10 @@ Luckly due pixel size from 70μm to 35μm cure a curve shaped model will bring g
 While pixel size become smaller and smaller these days, that don’t mean we can’t improve it to have a better visual surface with a technic called “Anti-aliasing”.  
 # Anti-aliasing
 In the simplest terms, anti-aliasing is a software-based approach to reducing how blocky your model looks. Anti-aliasing smooths out jagged appearance by blending the edge of a pixel with the adjacent colors resulting in a far more realistic shape. While these blended pixels are still pixels (squares) the smoothing make our eyes to interpolate the model and give a depth perception that “fixes” the lack of curves.  
-Resin wise, the faded pixels will cure with less “time/strength” giving different properties and visuals, the less the brightness less time a pixel will cure up to a point. Adjacent faded pixels will attach to solid neighbors and detach/not-hold from the other adjacent point, this will create a “half pixel” and a way to have interpolated curves.
 
 ![AA Sample](https://hardzone.es/app/uploads-hardzone.es/2020/04/Anti-Aliasing-1.jpg)
+
+Resin wise, the faded pixels will cure with less “time/strength” giving different properties and visuals, the less the brightness less time a pixel will cure up to a point. Adjacent faded pixels will attach to solid neighbors and detach/not-hold from the other adjacent point, this will create a “half pixel” and a way to have interpolated curves.
 
 ![AA on resin](https://www.formware.co/Content/Images/article-antialiasing/antialiasing1.jpg)
 
