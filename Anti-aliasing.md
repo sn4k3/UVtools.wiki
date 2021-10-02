@@ -58,4 +58,4 @@ On blur:
 As noticed on comparison the most faded pixels are gone and are solid black now. On software and for our vision the original will always look better, but that doesn’t matter anyway if is not the real output on the printer. Give your printer less effort cleaner resin on the VAT!
 
 # Calibrate Anti-aliasing
-Some people ask this (Which level? Blur?), the best way to pick the best method is to try a real print on a curvy model compare results and decide yourself, there are many variables and models, one can work for you while the same may not for others. But in general term use simpler methods that provide a good range and sanitize the pixels with UVtools. Don’t use aggressive/thick blurs.
+Some people ask this (Which level? Blur?), the best way to pick the best method is to try each method on a real print with a curvy model, compare results and decide yourself. There are many variables and models, one can work for you while the same may not for others. But in general term use simpler methods that provide a good range and sanitize the pixels with UVtools. Don’t use aggressive/thick blurs.
