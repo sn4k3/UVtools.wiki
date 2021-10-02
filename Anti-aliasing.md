@@ -17,6 +17,8 @@ Resin wise, the faded pixels will cure with less “time/strength” giving diff
 # The problem
 Different slicers may have different Anti-aliasing algorithms, but all share a common problem. They output fade pixels to a level that they serve no purpose but worse they introduce issue. Remember that a faded pixel will under-cure, if you keep fading adjacent pixels the darker they get, it become less probable for them to bound to each other – Creating floating partial cured bits and milky stuff in the resin. While is not that bad isn’t that good either and this can be avoided… Lets further inspect the problem:
 
+![AA Preview](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_pie_preview.jpg)
+
 ![AA PIE](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_pie.jpg)
 
 That test model was created with UVtools – Calibration – Grayscale. Results depend on resin, curing time, temperature, UV power, etc. The numbers represent the pixel brightness from “255” to “160” at 3s curing time, and as observed we see imperfections starting at “190”, which is not bad at this point, but see what start to happens at “175-170” pixels are starting to not bound to each other since they are too much faded and not cured enough to make the reaction to bound, at “170” isn’t very bad because it still to attach to solid white pixels, but when a big void comes or too many adjacent faded pixels groups it start to create holes. Problem just goes worse and worse as we dim the pixels, at “165” we barely can see the number, at “160” is a complete void and bellow that is just complete disaster. So, with this test we can conclude that pixels below certain brightness will serve no purpose other than create issues on the resin and leave uncured bits behind.
