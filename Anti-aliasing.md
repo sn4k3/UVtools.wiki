@@ -18,7 +18,7 @@ Different slicers may have different Anti-aliasing algorithms, but all share a c
 
 ![AA PIE](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_pie.jpg)
 
-That test model was created with UVtools – Calibration – Grayscale, results depend on resin, curing time, temperature, UV power, etc. The numbers represent the pixel brightness from “255” to “160” at 3s curing time, and as observed we see imperfections starting at “190”, which is not bad at this point, but see what start to happens at “175-170” pixels are starting to not bound to each other since they are too much faded and not cured enough to make the reaction to bound, at “170” isn’t very bad because it still to attach to solid white pixels, but when a big void comes or too many adjacent faded pixels groups it start to create holes. Problem just goes worse and worse as we dim the pixels, at “165” we barely can see the number and at “160” is a complete void. So, with this test we can conclude that pixels below certain brightness will serve no purpose other than create issues on the resin and leave uncured bits behind.
+That test model was created with UVtools – Calibration – Grayscale. Results depend on resin, curing time, temperature, UV power, etc. The numbers represent the pixel brightness from “255” to “160” at 3s curing time, and as observed we see imperfections starting at “190”, which is not bad at this point, but see what start to happens at “175-170” pixels are starting to not bound to each other since they are too much faded and not cured enough to make the reaction to bound, at “170” isn’t very bad because it still to attach to solid white pixels, but when a big void comes or too many adjacent faded pixels groups it start to create holes. Problem just goes worse and worse as we dim the pixels, at “165” we barely can see the number and at “160” is a complete void. So, with this test we can conclude that pixels below certain brightness will serve no purpose other than create issues on the resin and leave uncured bits behind.
 
 Slicer-wise they just blend pixels or use divisions, eg:
 
@@ -52,7 +52,7 @@ Result:
 
 ![AA VS](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_model_vs.png)
 
-On software for our vision the original will always look better, but that doesn’t matter anyway if is not the real output on the printer. Give your printer less effort cleaner resin on the VAT!
+As noticed on comparison the most faded pixels are gone and are solid black now. On software and for our vision the original will always look better, but that doesn’t matter anyway if is not the real output on the printer. Give your printer less effort cleaner resin on the VAT!
 
 # Calibrate Anti-aliasing
 Some people ask this (Which level? Blur?), the best way to pick the best method is to try a real print on a curvy model compare results and decide yourself, there are many variables and models, one can work for you while the same may not for others. But in general term use simpler methods that provide a good range and sanitize the pixels with UVtools. Don’t use aggressive/thick blurs.
