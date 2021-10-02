@@ -47,8 +47,7 @@ With UVtools you can clean those pixels and have a cleaner and safer file:
 1. Run the grayscale test with your conditions (Optional)
 2. Go to: Tools – Pixel arithmetic
 3. Click on “Heal anti-aliasing” preset
-4. Adjust the inclusive value from up the brightness you want to discard the pixels and turn them into black
-Result:
+4. Adjust the inclusive value from up to the brightness you want to discard the pixels and turn them into blacks. Result:
 
 ![AA VS](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_model_vs.png)
 
