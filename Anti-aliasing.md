@@ -17,7 +17,7 @@ Resin wise, the faded pixels will cure with less “time/strength” giving diff
 # The problem
 Different slicers may have different Anti-aliasing algorithms, but all share a common problem. They output fade pixels to a level that they serve no purpose but worse they introduce issue. Remember that a faded pixel will under-cure, if you keep fading adjacent pixels the darker they get, it become less probable for them to bound to each other – Creating floating partial cured bits and milky stuff in the resin. While is not that bad isn’t that good either and this can be avoided… Lets further inspect the problem:
 
-![AA Preview](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_pie_preview.jpg)
+![AA Preview](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_pie_preview.png)
 
 ![AA PIE](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_pie.jpg)
 
