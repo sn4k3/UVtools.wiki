@@ -51,6 +51,8 @@ With UVtools you can clean those pixels and have a cleaner and safer file:
 
 ![AA VS](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_model_vs.png)
 
+On blur:
+
 ![AA VS2](https://raw.githubusercontent.com/sn4k3/UVtools/master/wiki/AA_model_vs2.png)
 
 As noticed on comparison the most faded pixels are gone and are solid black now. On software and for our vision the original will always look better, but that doesn’t matter anyway if is not the real output on the printer. Give your printer less effort cleaner resin on the VAT!
