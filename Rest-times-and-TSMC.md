@@ -148,7 +148,13 @@ It can also be known as the minimum speed your print head will slow down before 
 - Less lost steps as you may get with higher values.
 Common values go from 0.4mm/s to 0.8mm/s
 3. **Acceleration:** How fast speed increment/decrement over time. Common values go from 800mm/s2 to 1000mm/s2
+
+#### Default settings and backup:
+
 If manufacture don’t share the original .gcode file, will be very hard to know the defaults, but the more probable are those settings are too aggressive and tuned for speed and bad quality.  
+Anyway you can attempt to dump the current settings by print this file: [(Click to download)](https://github.com/sn4k3/UVtools/raw/master/wiki/uvtools_dump_eeprom.gcode)
+
+#### Apply the new settings:
 
 To change those values you need to prepare a file.gcode and print it on the printer, here my starting point script:
 ```
@@ -172,7 +178,7 @@ You are free to test and change those values, it will not fit everyone, nothing 
 # Bonus
 If you are unable to change the acceleration settings via gcode there still one thing you can use: UVtools dynamic lift heights! Still, you need a compatible printer to do such, it will tell you if not compatible, but even still not compatible there is no risk in run the tool. Even if you do the acceleration tuning you can benefit from this tool, because acceleration does not dynamic change based on layer, and this tool can change lifts and speeds based on layer mass!
 
-[![dynamic layer heights](https://github.com/sn4k3/UVtools/raw/master/wiki/dynamic_layer_heights.png)](https://github.com/sn4k3/UVtools/raw/master/wiki/dynamic_layer_heights.png)
+[![dynamic lifts](https://github.com/sn4k3/UVtools/raw/master/wiki/dynamic_lifts.png)](https://github.com/sn4k3/UVtools/raw/master/wiki/dynamic_lifts.png)
 
 **My recommendation is as follow:**
 1. First you need to know your optimal lift height, what normally works to you all the time.
