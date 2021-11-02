@@ -158,8 +158,8 @@ Anyway you can attempt to dump the current settings by print this file: [(Click 
 
 To change those values you need to prepare a file.gcode and print it on the printer, here my starting point script:
 ```
-M8006 I0.7 ; Maximum starting speed mm/s
-M8007 I0.4 ; Jerk mm/s
+M8006 I1   ; Maximum starting speed mm/s (Should be I0.7, but most firmwares constrains everything below I1)
+M8007 I1   ; Jerk mm/s (Should be I0.4, but most firmwares constrains everything below I1)
 M8008 I400 ; Acceleration mm/s2
 M8013 I5   ; maximum speed of Z motion mm/s
 M8500      ; save configuration permanently
