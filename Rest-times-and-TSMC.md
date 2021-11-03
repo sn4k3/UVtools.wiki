@@ -157,13 +157,7 @@ Anyway you can attempt to dump the current settings by print this file: [(Click 
 #### Apply the new settings:
 
 To change those values you need to prepare a file.gcode and print it on the printer, here my starting point script:
-```
-M8006 I1   ; Maximum starting speed mm/s (Should be I0.7, but most firmwares constrains everything below I1)
-M8007 I1   ; Jerk mm/s (Should be I0.4, but most firmwares constrains everything below I1)
-M8008 I400 ; Acceleration mm/s2
-M8013 I5   ; maximum speed of Z motion mm/s
-M8500      ; save configuration permanently
-```
+
 1. Put the file in the printer USB drive [(Click to download)](https://github.com/sn4k3/UVtools/raw/master/wiki/uvtools_acceleration.gcode)
 2. Print the file
 3. Reboot the printer to fetch the new configuration
