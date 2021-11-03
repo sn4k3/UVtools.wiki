@@ -169,6 +169,8 @@ While my settings slow down your print compared with the original and 1 lift seq
 
 You are free to test and change those values, it will not fit everyone, nothing better than run some dry tests without VAT and see how it goes with your liftings. The settings I post are conservative for quality and to solve the problem. This is anti VROOM and serious VROOM print faster but at a cost. Is up to you what you are after, speed or quality and peace of mind.  
 
+Video of the effect: https://www.youtube.com/watch?v=twbTG8OcJYI
+
 # Bonus
 If you are unable to change the acceleration settings via gcode there still one thing you can use: UVtools dynamic lift heights! Still, you need a compatible printer to do such, it will tell you if not compatible, but even still not compatible there is no risk in run the tool. Even if you do the acceleration tuning you can benefit from this tool, because acceleration does not dynamic change based on layer, and this tool can change lifts and speeds based on layer mass!
 
