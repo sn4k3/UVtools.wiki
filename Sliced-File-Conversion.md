@@ -14,7 +14,7 @@ UVtools made that possible, unlocking the freedom of slicer choose. So you can u
 4. Put the output file on a pen and print
 
 # Compatible formats
-See: https://github.com/sn4k3/UVtools#known-formats 
+See: https://github.com/sn4k3/UVtools#known-file-formats
 
 # How it works internally
 1. An empty target format is created with the default structure
